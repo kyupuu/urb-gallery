@@ -1,10 +1,10 @@
 {
-  "title": "点滅タイプ",
+  "title": "明暗タイプ",
   "author": "きゅぷ",
   "group": "高津高校科学部",
   "region": "大阪府",
   "kind": "光る",
-  "desc": "LEDが点滅して表示されます",
+  "desc": "LEDが明るくなったりして表示されます",
   "tags": ["LED", "KSL"],
   "lab": "block",
   "date": "2026-12-15"
