@@ -2,7 +2,7 @@
   "title": "点滅タイプ",
   "author": "きゅぷ",
   "group": "高津高校科学部",
-  "region": 大阪府",
+  "region": "大阪府",
   "kind": "光る",
   "desc": "LEDが点滅して表示されます",
   "tags": ["LED", "KSL"],
